@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "five-senses-ext"
+version = "0.1.0"
+description = "Additive, standalone extension package for 5-Senses: byte codec, Eyes, Ears, provenance log, repo guard. Never imports or modifies the host repository."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+five-senses-ext = "five_senses_ext.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["five_senses_ext*"]
